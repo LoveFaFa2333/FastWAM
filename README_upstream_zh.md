@@ -2,8 +2,9 @@
 
 **Fast-WAM: Do World Action Models Need Test-time Future Imagination?** 的官方代码仓库。
 
-[![English](https://img.shields.io/badge/README-English-111111.svg)](./README.md)
-[![中文](https://img.shields.io/badge/README-%E4%B8%AD%E6%96%87-d14836.svg)](./README_zh.md)
+[![Fork README (HKCLR)](https://img.shields.io/badge/README-Fork%20(HKCLR)-2ea44f.svg)](./README.md)
+[![English (Upstream)](https://img.shields.io/badge/README-English-111111.svg)](./README_upstream.md)
+[![中文 (Upstream)](https://img.shields.io/badge/README-%E4%B8%AD%E6%96%87-d14836.svg)](./README_upstream_zh.md)
 
 [![arXiv](https://img.shields.io/badge/arXiv-2603.16666-b31b1b.svg)](https://arxiv.org/abs/2603.16666)
 [![Project Page](https://img.shields.io/badge/Project_Page-Fast--WAM-2ea44f.svg)](https://yuantianyuan01.github.io/FastWAM/)
