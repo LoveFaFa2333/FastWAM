@@ -43,6 +43,12 @@ dependencies = [
   "websockets==15.0.1",
 ]
 
+[project.optional-dependencies]
+serve = [
+  "websockets>=12.0",
+  "msgpack>=1.0.5",
+]
+
 [tool.setuptools.package-dir]
 "" = "src"
 

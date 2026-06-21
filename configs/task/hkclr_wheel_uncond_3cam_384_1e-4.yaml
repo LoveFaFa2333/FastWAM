@@ -6,11 +6,11 @@ defaults:
   - _self_
 
 # dataloading
-batch_size: 16
+batch_size: 1
 num_workers: 8
 
 model:
-  mot_checkpoint_mixed_attn: false
+  mot_checkpoint_mixed_attn: true
 
 # scheduler
 lr_scheduler_type: "cosine"

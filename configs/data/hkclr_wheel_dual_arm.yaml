@@ -8,7 +8,7 @@
 train:
   _target_: fastwam.datasets.lerobot.robot_video_dataset.RobotVideoDataset
   dataset_dirs:
-    - ./data/hkclr_wheel_dual_arm
+    - /home/gang/.cache/huggingface/lerobot/hkclr_dataset_mobile_push_chair
   shape_meta:
     images:
       - key: cam_high
@@ -65,7 +65,7 @@ train:
 val:
   _target_: fastwam.datasets.lerobot.robot_video_dataset.RobotVideoDataset
   dataset_dirs:
-    - ./data/hkclr_wheel_dual_arm
+    - /home/gang/.cache/huggingface/lerobot/hkclr_dataset_mobile_push_chair
   shape_meta:
     images:
       - key: cam_high
