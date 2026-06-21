@@ -7,7 +7,7 @@ defaults:
 
 # dataloading
 batch_size: 1
-num_workers: 8
+num_workers: 1
 
 model:
   mot_checkpoint_mixed_attn: true
